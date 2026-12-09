@@ -49,6 +49,29 @@
   </div>
 </div>
 
+<!-- Certifications Carousel -->
+<div class="bg-white border-y border-slate-100 py-10 md:py-14">
+  <div class="max-w-screen-xl mx-auto px-6">
+    <p class="text-center text-xs font-black tracking-[0.25em] uppercase text-slate-400 mb-8">
+      <%= t('home.index.certifications_label') %>
+    </p>
+    <div class="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+      <div class="flex w-max animate-marquee hover:[animation-play-state:paused]">
+        <% 2.times do |half| %>
+          <div class="flex shrink-0 items-center gap-16 pr-16"<%= ' aria-hidden="true"'.html_safe unless half.zero? %>>
+            <% 3.times do |set| %>
+              <%= image_tag "cert-etl.png", class: "h-16 md:h-20 w-auto object-contain", alt: (half.zero? && set.zero? ? "ETL cETLus Listed" : "") %>
+              <%= image_tag "cert-etl-sanitation.png", class: "h-16 md:h-20 w-auto object-contain", alt: (half.zero? && set.zero? ? "ETL Sanitation Listed" : "") %>
+              <%= image_tag "cert-nsf.png", class: "h-16 md:h-20 w-auto object-contain", alt: (half.zero? && set.zero? ? "NSF Certified" : "") %>
+              <%= image_tag "cert-doe.png", class: "h-16 md:h-20 w-auto object-contain", alt: (half.zero? && set.zero? ? "DOE Compliant" : "") %>
+            <% end %>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- Features Section -->
 <div class="bg-white py-24">
   <div class="max-w-screen-xl mx-auto px-6">

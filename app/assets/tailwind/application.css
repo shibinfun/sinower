@@ -3,6 +3,7 @@
 @theme {
   --animate-fade-in-up: fade-in-up 0.2s ease-out;
   --animate-fade-in-right: fade-in-right 0.2s ease-out;
+  --animate-marquee: marquee 30s linear infinite;
 
   @keyframes fade-in-up {
     from {
@@ -23,6 +24,15 @@
     to {
       opacity: 1;
       transform: translateX(0);
+    }
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
     }
   }
 }
