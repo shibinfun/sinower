@@ -45,6 +45,16 @@
         </div>
       </div>
     </div>
+      <!-- Certifications -->
+      <div class="mt-8 flex flex-wrap items-center gap-x-10 gap-y-6">
+        <span class="text-xs font-bold tracking-[0.2em] uppercase text-slate-500"><%= t('home.index.certifications_label') %></span>
+        <div class="flex flex-wrap items-center gap-x-8 gap-y-4">
+          <%= image_tag "cert-etl-white.png", class: "h-8 md:h-10 w-auto object-contain opacity-70 hover:opacity-100 transition-opacity", alt: "ETL cETLus Listed" %>
+          <%= image_tag "cert-etl-sanitation-white.png", class: "h-8 md:h-10 w-auto object-contain opacity-70 hover:opacity-100 transition-opacity", alt: "ETL Sanitation Listed" %>
+          <%= image_tag "cert-nsf-white.png", class: "h-8 md:h-10 w-auto object-contain opacity-70 hover:opacity-100 transition-opacity", alt: "NSF Certified" %>
+          <%= image_tag "cert-doe-white.png", class: "h-8 md:h-10 w-auto object-contain opacity-70 hover:opacity-100 transition-opacity", alt: "DOE Compliant" %>
+        </div>
+      </div>
       <hr class="my-6 border-slate-800 sm:mx-auto lg:my-8" />
       <div class="sm:flex sm:items-center sm:justify-between">
           <span class="text-sm text-slate-400 sm:text-center">© 2026 <a href="<%= root_path %>" class="hover:underline">Sinower™</a>. <%= t('footer.rights_reserved') %>
